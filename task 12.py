@@ -1,0 +1,35 @@
+#mylist = [1,2,3,4,5,6,7]
+#print(mylist[0])
+#print(mylist[1])
+#print(mylist[2])
+#print(mylist[3])
+#print(mylist[0:6])
+#print(mylist[ :7])
+#print(mylist[ :2])
+#print(mylist[4: ])
+#print(mylist[ : ])
+#print(mylist[1:6:2])
+#print(mylist[0:6:2])
+mylist =["apple","mango","grapes","orange"]
+mylist1 =["kiwi","avocado"]
+#if "apple" in mylist:
+#    print("if yes 'apple' in my list")
+#print(mylist)
+#mylist[1]="watermelon"
+#print(mylist)
+#mylist[0:2]=["kiwi","banana"]
+#print(mylist)
+mylist.insert(0,"pomogranate")
+print(mylist)
+mylist.append("cherry")
+print(mylist)
+mylist.extend(mylist1)
+print(mylist)
+mylist.remove("grapes")
+print(mylist)
+mylist.pop(1)
+print(mylist)
+mylist.sort()
+print(mylist)
+mylist.clear()
+print(mylist)
