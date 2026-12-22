@@ -26,4 +26,6 @@ else:
         print("b is large")
     else:
         print("c is large")
-     
+
+x=5
+print(x)
